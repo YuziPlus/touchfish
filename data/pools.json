@@ -231,7 +231,7 @@
         "MAGE": 637,
         "PRIEST": 813
       },
-      "Archived": false,
+      "Archived": true,
       "CardReplacements": {
         "VAN_EX1_536": "NAX_EX1_536",
         "VAN_CS2_237": "BRM9554_CS2_237",
@@ -278,7 +278,7 @@
         "MAGE": 637,
         "PRIEST": 813
       },
-      "Archived": true,
+      "Archived": false,
       "CardReplacements": {
         "VAN_EX1_536": "NAX_EX1_536",
         "VAN_CS2_237": "BRM9554_CS2_237",
